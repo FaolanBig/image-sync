@@ -1,2 +1,3 @@
-# openvas-image-sync
-mirrors OpenVAS docker images
+# Mirror for public docker images
+
+- OpenVAS
