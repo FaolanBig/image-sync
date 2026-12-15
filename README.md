@@ -1,3 +1,3 @@
 # Mirror for public docker images
 
-- OpenVAS
+- [x] OpenVAS
